@@ -192,7 +192,7 @@ Dengan demikian, CNN dengan Class Weight merupakan konfigurasi terbaik di antara
 Cara Menjalankan
 Clone atau unduh repositori:
 bash
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/abidsabrizaki-arch/JST_KELOMPOK11
 
 Masuk ke direktori repositori:
 bash
