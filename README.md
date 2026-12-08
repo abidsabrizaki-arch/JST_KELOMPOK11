@@ -210,8 +210,3 @@ jupyter notebook
 Buka notebook penelitian dan jalankan seluruh sel secara berurutan dari atas ke bawah.
 
 Notebook akan menjalankan tahapan pemuatan dataset, prapemrosesan citra, pembagian data training, validation, dan testing, perancangan model Dense dan CNN, pelatihan menggunakan Backpropagation, penerapan Class Weight, serta evaluasi dan visualisasi hasil klasifikasi.
-
-Catatan: Jika notebook menggunakan Google Colab, dataset dapat disiapkan melalui Google Drive atau diunduh langsung dari repositori sumber sesuai jalur direktori yang ditentukan dalam notebook.
-
- vol. 12, no. 9, Art. no. 1176, 2026.
-D. E. Rumelhart, G. E. Hinton, and R. J. Williams, “Learning representations by back-propagating errors,” Nature, vol. 323, pp. 533–536, 1986.
